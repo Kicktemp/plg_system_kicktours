@@ -1,2 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<updates></updates>
+<updates>
+  <update>
+    <name>System - Kick Tours</name>
+    <description>Kick Tours Plugin</description>
+    <element>kicktours</element>
+    <type>plugin</type>
+    <folder>system</folder>
+    <client>site</client>
+    <section>updates</section>
+    <version>1.0.0</version>
+    <security>0</security>
+    <changelogurl>https://raw.githubusercontent.com/Kicktemp/plg_system_kicktours/main/changelog.xml</changelogurl>
+    <infourl title="Kick Tours">https://github.com/Kicktemp/plg_system_kicktours</infourl>
+    <downloads>
+      <downloadurl type="full" format="zip">https://github.com/Kicktemp/plg_system_kicktours/releases/download/v1.0.0/plg_system_kicktours_1.0.0.zip</downloadurl>
+    </downloads>
+    <sha256>5254fa00ad6e8dc28f8a1b08ece1687335b187b40b4edcabc1b458496d8dcac8</sha256>
+    <sha384>9996b86c80662f28eebda7b5248d8262cd32c8ec96591506d810bf6dfc69bffb687a4476b9402172074e3d8c61bee9f6</sha384>
+    <sha512>6a1689b0ed3359a58ea34d370e1fb462fa196cd1eede3078c5932f58075bdd60e73464e65528194840b6be065522a68fe3911166d261890227aae89dff29e0bd</sha512>
+    <tags>
+      <tag>stable</tag>
+    </tags>
+    <maintainer>Kicktemp GmbH</maintainer>
+    <maintainerurl>https://kicktemp.com</maintainerurl>
+    <php_minimum>8.1</php_minimum>
+    <targetplatform name="joomla" version="((5\.4)|(6\.[0-9]))"></targetplatform>
+  </update>
+</updates>
