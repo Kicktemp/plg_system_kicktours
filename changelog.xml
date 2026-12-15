@@ -1,0 +1,14 @@
+<changelogs>
+  <changelog>
+    <element>kicktours</element>
+    <type>plugin</type>
+    <version>1.0.0</version>
+    <addition>
+      <item>Touren aus dem Ordner tours/ werden bei der Installation angelegt und bei jedem Update aktualisiert</item>
+      <item>Status und Zugriffsebene der Touren auf der Kundenseite bleiben bei Updates erhalten</item>
+      <item>Touren, die im Paket fehlen, werden beim Update entfernt, bei der Deinstallation alle Touren des Plugins</item>
+      <item>Jede Tour per Link starten: administrator/index.php?starttour=TOUR-KENNUNG</item>
+      <item>Zugriffsebene in der Tour-JSON per ID oder Titel, Fallback auf Public</item>
+    </addition>
+  </changelog>
+</changelogs>

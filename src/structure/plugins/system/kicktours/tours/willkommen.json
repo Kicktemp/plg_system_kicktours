@@ -1,0 +1,39 @@
+{
+    "tours": [
+        {
+            "uid": "plg_system_kicktours.willkommen",
+            "title": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WILLKOMMEN_TITLE",
+            "description": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WILLKOMMEN_DESCRIPTION",
+            "extensions": ["com_cpanel"],
+            "url": "administrator/index.php",
+            "published": 1,
+            "language": "*",
+            "access": 1,
+            "autostart": 1,
+            "note": "",
+            "steps": [
+                {
+                    "title": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WILLKOMMEN_STEP_MENU_TITLE",
+                    "description": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WILLKOMMEN_STEP_MENU_DESCRIPTION",
+                    "position": "right",
+                    "target": "#sidebarmenu",
+                    "type": "next"
+                },
+                {
+                    "title": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WILLKOMMEN_STEP_TOURS_TITLE",
+                    "description": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WILLKOMMEN_STEP_TOURS_DESCRIPTION",
+                    "position": "bottom",
+                    "target": ".header-tours,#header",
+                    "type": "next"
+                },
+                {
+                    "title": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WILLKOMMEN_STEP_HELP_TITLE",
+                    "description": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WILLKOMMEN_STEP_HELP_DESCRIPTION",
+                    "position": "center",
+                    "target": "",
+                    "type": "next"
+                }
+            ]
+        }
+    ]
+}

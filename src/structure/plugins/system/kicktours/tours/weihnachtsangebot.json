@@ -1,0 +1,82 @@
+{
+    "tours": [
+        {
+            "uid": "plg_system_kicktours.weihnachtsangebot",
+            "title": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WEIHNACHTSANGEBOT_TITLE",
+            "description": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WEIHNACHTSANGEBOT_DESCRIPTION",
+            "extensions": ["com_content"],
+            "url": "administrator/index.php?option=com_content&view=articles",
+            "published": 1,
+            "language": "*",
+            "access": 1,
+            "autostart": 0,
+            "note": "",
+            "steps": [
+                {
+                    "title": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WEIHNACHTSANGEBOT_STEP_NEW_TITLE",
+                    "description": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WEIHNACHTSANGEBOT_STEP_NEW_DESCRIPTION",
+                    "position": "bottom",
+                    "target": ".button-new",
+                    "type": "interactive",
+                    "interactive_type": "submit"
+                },
+                {
+                    "title": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WEIHNACHTSANGEBOT_STEP_TITLE_TITLE",
+                    "description": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WEIHNACHTSANGEBOT_STEP_TITLE_DESCRIPTION",
+                    "position": "bottom",
+                    "target": "#jform_title",
+                    "type": "interactive",
+                    "interactive_type": "text",
+                    "params": {"required": 1, "requiredvalue": ""}
+                },
+                {
+                    "title": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WEIHNACHTSANGEBOT_STEP_TEXT_TITLE",
+                    "description": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WEIHNACHTSANGEBOT_STEP_TEXT_DESCRIPTION",
+                    "position": "bottom",
+                    "target": "#jform_articletext,#jform_articletext_ifr",
+                    "type": "interactive",
+                    "interactive_type": "other"
+                },
+                {
+                    "title": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WEIHNACHTSANGEBOT_STEP_CATEGORY_TITLE",
+                    "description": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WEIHNACHTSANGEBOT_STEP_CATEGORY_DESCRIPTION",
+                    "position": "top",
+                    "target": "joomla-field-fancy-select .choices[data-type=select-one]",
+                    "type": "interactive",
+                    "interactive_type": "other"
+                },
+                {
+                    "title": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WEIHNACHTSANGEBOT_STEP_TAB_TITLE",
+                    "description": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WEIHNACHTSANGEBOT_STEP_TAB_DESCRIPTION",
+                    "position": "bottom",
+                    "target": "button[role=\"tab\"][aria-controls=\"publishing\"],button[aria-controls=\"publishing\"]",
+                    "type": "interactive",
+                    "interactive_type": "button"
+                },
+                {
+                    "title": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WEIHNACHTSANGEBOT_STEP_PUBLISHDOWN_TITLE",
+                    "description": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WEIHNACHTSANGEBOT_STEP_PUBLISHDOWN_DESCRIPTION",
+                    "position": "bottom",
+                    "target": "#jform_publish_down",
+                    "type": "interactive",
+                    "interactive_type": "other"
+                },
+                {
+                    "title": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WEIHNACHTSANGEBOT_STEP_SAVE_TITLE",
+                    "description": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WEIHNACHTSANGEBOT_STEP_SAVE_DESCRIPTION",
+                    "position": "bottom",
+                    "target": "#save-group-children-save .button-save",
+                    "type": "interactive",
+                    "interactive_type": "submit"
+                },
+                {
+                    "title": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WEIHNACHTSANGEBOT_STEP_DONE_TITLE",
+                    "description": "PLG_SYSTEM_KICKTOURS_GUIDEDTOUR_WEIHNACHTSANGEBOT_STEP_DONE_DESCRIPTION",
+                    "position": "center",
+                    "target": "",
+                    "type": "next"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,87 @@
+{
+  "name": "KickTours",
+  "description": "Joomla-Systemplugin, das Geführte Touren (Guided Tours) als installierbares Paket ausliefert und über das Repo aktualisiert.",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "boilerplate": "cross-env KICK_CONFIG=boilerplate node ./scripts/tasks/copy.js",
+    "copy": "cross-env KICK_CONFIG=copy node ./scripts/tasks/copy.js",
+    "copyrelease": "cross-env KICK_CONFIG=release node ./scripts/tasks/copy.js",
+    "copypackage": "cross-env KICK_CONFIG=package node ./scripts/tasks/copy.js",
+    "watch": "node ./scripts/tasks/watch.js",
+    "cleaner": "node ./scripts/tasks/clean.js",
+    "archives": "cross-env node ./scripts/tasks/archives.js",
+    "buildintern": "npm run cleaner && npm run copyrelease && npm run copypackage && npm run archives",
+    "release": "npm run cleaner && npm run copyrelease && npm run copypackage && npm run archives && npm run updateXML",
+    "updateXML": "node ./scripts/tasks/xml.js",
+    "download:joomla5": "sh ./scripts/joomla5.sh",
+    "download:joomla6": "sh ./scripts/joomla6.sh",
+    "publishtag": "sh ./scripts/post.sh"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kicktemp/plg_system_kicktours.git"
+  },
+  "keywords": [
+    "joomla",
+    "guided-tours",
+    "plugin"
+  ],
+  "author": {
+    "name": "Kicktemp GmbH",
+    "email": "hello@kicktemp.com",
+    "url": "https://kicktemp.com"
+  },
+  "contributors": [
+    {
+      "name": "Niels Nübel",
+      "email": "niels@kicktemp.com"
+    },
+    {
+      "name": "Stefan Wendhausen",
+      "email": "stefan@kicktemp.com"
+    }
+  ],
+  "license": "GPL-2.0-or-later",
+  "bugs": {
+    "url": "https://github.com/Kicktemp/plg_system_kicktours/issues"
+  },
+  "homepage": "https://github.com/Kicktemp/plg_system_kicktours#readme",
+  "buildconfigs": {
+    "proxy": "http://guidedtours.kick6.test"
+  },
+  "placeholder": {
+    "[PACKAGE_NAME]": "plg_system_kicktours",
+    "[PROJECT_NAME]": "Kick Tours",
+    "[PRODUCT_NAME]": "Kick Tours",
+    "[ELEMENT]": "kicktours",
+    "[OWNER]": "Kicktemp",
+    "[REPO]": "plg_system_kicktours",
+    "[BRANCH]": "main",
+    "[AUTHOR]": "Kicktemp GmbH",
+    "[AUTHOR_EMAIL]": "hello@kicktemp.com",
+    "[COPYRIGHT]": "Copyright © 2026 Kicktemp GmbH. All rights reserved.",
+    "[LICENSE]": "GNU General Public License version 2 or later; see LICENSE.txt",
+    "[AUTHOR_URL]": "https://kicktemp.com",
+    "[DATE]": "16.12.2026",
+    "[SECURITY]": "0",
+    "[PLUGINTYPE]": "system",
+    "[STABILITY]": "stable"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "archiver": "^8.0.0",
+    "chokidar": "^5.0.0",
+    "cross-env": "^10.1.0",
+    "fast-xml-parser": "^5.3.4",
+    "fs-extra": "^11.3.3",
+    "glob": "^15.0.5"
+  },
+  "overrides": {
+    "readdir-glob": {
+      "minimatch": "^11.0.13"
+    }
+  }
+}

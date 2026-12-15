@@ -1,0 +1,19 @@
+### WebStorm/IntelliJ ###
+/.idea
+
+# Dependency directories
+/node_modules
+
+# Build generated
+/dist5
+/dist6
+/archives
+/sourcefiles
+/releasefiles
+/package
+/oldupdate.xml
+
+.DS_Store
+
+# Claude
+/.claude
