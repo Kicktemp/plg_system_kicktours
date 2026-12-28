@@ -75,9 +75,9 @@
     "archiver": "^8.0.0",
     "chokidar": "^5.0.0",
     "cross-env": "^10.1.0",
-    "fast-xml-parser": "^5.3.4",
+    "fast-xml-parser": "^5.12.2",
     "fs-extra": "^11.3.3",
-    "glob": "^15.0.5"
+    "glob": "^15.0.12"
   },
   "overrides": {
     "readdir-glob": {
